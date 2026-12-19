@@ -1,0 +1,29 @@
+<html>
+<head><centre> <h1> Cambridge international school,akudi </h1> </centre> </head>
+<Body>
+<ol> 
+<li><h1> cambridge international school </h1></li>
+</ol>
+<img src="C:\Users\lenovo\Desktop\cis.jpg" width="500px" height="300px"
+<p><h3>Akurdi is where the Cambridge story began, and that history sits lightly on our shoulders every morning when the gates open.
+
+We are an old campus with young ideas. The same corridors that saw our first batch now carry students to a robotics lab and an AI classroom. What has not changed is the belief that a child is not a score — a child is a person learning how to think, how to lose gracefully, and how to begin again on Monday.
+
+To parents considering us: come and sit at the back of a classroom for one period. That will tell you more than any brochure. Our door is genuinely open.
+</h3> </p><h3>
+
+<a href="https://www.cambridgeinternationalschool.in/schools/akurdi">click here to know about us</a></p>
+<p>Admissions Open: 2027–28 at Cambridge International School, Akurdi, Pune
+Admissions are open on a rolling basis (Nursery to Grade 12, CBSE) at Cambridge International School, Akurdi. The campus offers smart learning, labs (including robotics, AI, and an Atal Tinkering Lab), sports, and co-curricular activities in a supportive environment.
+• Address: 170 Dnyaneshwar Colony, Opp. ND Tower, Behind PCMC Hospital, Akurdi, Pune-411035
+• Contact: +91 95521 52500 / +91 70832 25343</h3> </p>
+
+
+<img src="C:\Users\lenovo\Desktop\juhi.jpg"  width = "600"  height=" 300"
+</Body>
+
+
+
+
+
+</html>
